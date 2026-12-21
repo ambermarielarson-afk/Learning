@@ -15,3 +15,10 @@ management practices.
 
 ## Projects
 More to come!
+## Lesson 3: GitHub Collaboration
+
+Learning about:
+- Branches
+- Pull requests
+- Code reviews
+- Merging changes
